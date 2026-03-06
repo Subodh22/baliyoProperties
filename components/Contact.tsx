@@ -47,22 +47,7 @@ export default function Contact() {
             </p>
           </div>
 
-          <div className="mt-8 flex flex-col gap-3">
-            <a
-              href="mailto:hello@baliyo.com"
-              className="font-dm text-[14px] text-accent hover:underline"
-            >
-              hello@baliyo.com
-            </a>
-            <a
-              href="https://www.linkedin.com/company/baliyo"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-dm text-[14px] text-accent hover:underline"
-            >
-              LinkedIn
-            </a>
-          </div>
+        
         </AnimateOnScroll>
 
         {/* Right — booking card */}
