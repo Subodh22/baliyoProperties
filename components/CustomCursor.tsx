@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import { motion, useMotionValue } from "framer-motion";
 
 export default function CustomCursor() {
   const [isHovering, setIsHovering] = useState(false);
@@ -9,9 +9,6 @@ export default function CustomCursor() {
 
   const mouseX = useMotionValue(-100);
   const mouseY = useMotionValue(-100);
-
-  const springX = useSpring(mouseX, { damping: 25, stiffness: 300 });
-  const springY = useSpring(mouseY, { damping: 25, stiffness: 300 });
 
   useEffect(() => {
     if (window.matchMedia("(hover: none) and (pointer: coarse)").matches) {
@@ -57,8 +54,8 @@ export default function CustomCursor() {
       <motion.div
         className="fixed top-0 left-0 pointer-events-none z-[9999]"
         style={{
-          x: springX,
-          y: springY,
+          x: mouseX,
+          y: mouseY,
           translateX: "-50%",
           translateY: "-50%",
         }}
